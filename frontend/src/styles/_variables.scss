@@ -1,0 +1,21 @@
+// =========================
+//  Design tokens — colours, spacing, typography.
+//  Reused across the whole application.
+// =========================
+$color-primary:      #2563eb;
+$color-primary-dark: #1e40af;
+$color-bg:           #f7f9fc;
+$color-surface:      #ffffff;
+$color-text:         #1f2937;
+$color-text-muted:   #6b7280;
+$color-border:       #e5e7eb;
+$color-success:      #10b981;
+$color-error:        #dc2626;
+
+$radius:    12px;
+$shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);
+$shadow:    0 4px 12px rgba(0, 0, 0, .06);
+
+$font-sans:  'Inter', system-ui, sans-serif;
+
+$breakpoint-mobile: 48rem; // 768px
